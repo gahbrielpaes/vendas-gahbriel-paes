@@ -6,6 +6,9 @@
 - Vendas: https://go.hotmart.com/W108931978A
 - Checkout com complementos: https://pay.hotmart.com/W108931978A?checkoutMode=10
 
+## Índice de cursos
+- Página (nossa): cursos/index.html — https://gahbrielpaes.github.io/vendas-gahbriel-paes/cursos/
+
 ## Cursos aprofundados (R$ 37; R$ 29 no checkout do principal)
 ### Eu Sou Presença
 - Página de vendas (nossa): cursos/eu-sou-presenca.html
@@ -54,7 +57,7 @@
 
 ## App
 - Página de vendas (nossa): app.html
-- Preço proposto R$ 19,90 — produto Hotmart ainda não criado; checkout provisório aponta para o programa principal.
+- Preço R$ 19,90 — produto Hotmart criado (ID 9249068, incluído no combo).
 
 ## Acesso vitalício (order bump R$ 9,90)
 - Vendas: https://go.hotmart.com/U108932529L
@@ -69,8 +72,8 @@
 ## Combo completo (NOVO — combo.html)
 - Página de vendas (nossa): combo.html — programa principal + 9 aprofundados + app, item a item
 - Preços: soma de referência R$ 449,90 (R$ 97 + 9×R$ 37 + R$ 19,90); soma promocional R$ 327,90 (R$ 47 + 9×R$ 29 no checkout + R$ 19,90)
-- **Preço proposto do combo: R$ 279** (≈15% sobre a soma promocional; economia de R$ 48,90)
-- ⚠️ PENDÊNCIA HOTMART: a oferta combo ainda NÃO existe na Hotmart — precisa ser criada/configurada (produto/oferta combo a R$ 279, ou cupom equivalente) pelo pai/browser. Não inventar link.
+- **Preço do combo: R$ 279** (≈15% sobre a soma promocional; economia de R$ 48,90)
+- ✅ Combo criado na Hotmart: Combo Completo Gahbriel Paes (ID 9249645, oferta pnxndsvf, R$ 279) — checkout https://pay.hotmart.com/H108947656X?checkoutMode=10 · divulgação https://go.hotmart.com/H108947656X?ap=5a86 · página https://gahbrielpaes.github.io/vendas-gahbriel-paes/combo.html (status na criação: cadastro em processo, aguardando liberação da Hotmart para o checkout abrir). Botões de combo.html e do índice já apontam para esse checkout.
 - Checkout provisório na página (transparente para o visitante): https://pay.hotmart.com/W108931978A?checkoutMode=10 (principal, aprofundados promocionais no checkout)
 - Link para o combo adicionado em index.html, app.html e nos 9 cursos/*.html
 
