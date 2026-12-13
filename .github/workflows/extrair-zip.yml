@@ -7,8 +7,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Extrair o zip preservando a estrutura
+      - name: Baixar e extrair o zip preservando a estrutura
         run: |
+          if [ ! -f vendas-gahbriel-paes.zip ]; then
+            curl -L --fail -o vendas-gahbriel-paes.zip https://github.com/gahbrielpaes/vendas-gahbriel-paes/releases/latest/download/vendas-gahbriel-paes.zip
+          fi
+          ls -lh vendas-gahbriel-paes.zip
           unzip -o vendas-gahbriel-paes.zip -d /tmp/extraido
           SRC=/tmp/extraido
           if [ ! -f "$SRC/index.html" ]; then
@@ -24,5 +28,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Publica paginas de vendas (index, app, cursos, assets)"
+          git commit -m "Atualiza paginas de vendas (videos e combo)" || echo "Sem alteracoes"
           git push
