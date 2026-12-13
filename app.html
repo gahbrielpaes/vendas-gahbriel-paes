@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang=pt-BR><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>App Gahbriel Paes — Gahbriel Paes</title><meta name=description content='Seu ritual diário no bolso: vela virtual, oração, búzios, tarô e gratidão.'><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0b0714;color:#f5f0ff;line-height:1.65}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}section{padding:84px 0;position:relative}
+.hero{min-height:96vh;display:flex;align-items:center;background:linear-gradient(90deg,rgba(11,7,20,.96) 20%,rgba(11,7,20,.55) 60%,rgba(11,7,20,.25)),url('assets/portal.jpg') center/cover}
+.badge{display:inline-block;background:rgba(212,175,55,.16);border:1px solid #d4af37;color:#f3d27a;padding:7px 14px;border-radius:99px;font-size:14px;font-weight:700}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:22px 0}h2{font-size:clamp(30px,4vw,46px);line-height:1.15;margin:10px 0 22px}h3{margin:0 0 8px}
+.lead{font-size:clamp(18px,2.2vw,22px);color:#ddd3f5;max-width:720px}.eyebrow{color:#d4af37;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+.btn{display:inline-block;background:linear-gradient(135deg,#d4af37,#f3d27a);color:#1a1205;font-weight:900;padding:17px 30px;border-radius:12px;text-decoration:none;font-size:18px;box-shadow:0 12px 34px rgba(212,175,55,.35);transition:.25s}.btn:hover{transform:translateY(-3px) scale(1.02)}
+.trust{display:flex;gap:16px;flex-wrap:wrap;color:#cfc4ea;margin-top:18px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.11);border-radius:20px;padding:26px;backdrop-filter:blur(8px);transition:.25s}.card:hover{transform:translateY(-5px);border-color:rgba(212,175,55,.6)}
+.card img{width:100%;height:210px;object-fit:cover;border-radius:14px;margin-bottom:16px}
+.face{width:150px;height:150px;object-fit:cover;border-radius:50%;border:4px solid #d4af37;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.video{max-width:880px;margin:44px auto;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55);border:1px solid rgba(212,175,55,.45)}
+.video video,.video img{width:100%;display:block}
+.price{font-size:64px;font-weight:950;color:#f3d27a}.old{text-decoration:line-through;color:#9b8fc0;font-size:24px}
+.offer{background:linear-gradient(160deg,rgba(88,28,135,.55),rgba(20,12,38,.9));border:1px solid rgba(212,175,55,.5);border-radius:26px;padding:42px;text-align:center}
+details{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:18px 22px;margin:12px 0}summary{font-weight:800;cursor:pointer}
+.reveal{opacity:0;transform:translateY(28px);transition:.8s}.reveal.on{opacity:1;transform:none}
+.sticky{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;text-align:center}@media(min-width:800px){.sticky{display:none}}
+.wa{position:fixed;right:18px;bottom:86px;background:#25d366;color:#062b16;font-weight:900;padding:13px 18px;border-radius:99px;text-decoration:none;z-index:9}
+footer{padding:44px 0;color:#9b8fc0;text-align:center;font-size:14px}.center{text-align:center}
+.bg2{background:linear-gradient(rgba(11,7,20,.88),rgba(11,7,20,.94)),url('assets/pratica-diaria.jpg') center/cover fixed}
+
+.bg-dor{background:linear-gradient(rgba(11,7,20,.90),rgba(11,7,20,.96)),url('assets/pessoa-estressada.jpg') center/cover}
+.bg-lotus{background:linear-gradient(rgba(11,7,20,.84),rgba(11,7,20,.94)),url('assets/bg-lotus.jpg') center/cover fixed}
+.bg-cadernos{background:linear-gradient(rgba(11,7,20,.88),rgba(11,7,20,.95)),url('assets/bg-cadernos.jpg') center/cover}
+.bg-guias{background:linear-gradient(rgba(11,7,20,.86),rgba(11,7,20,.95)),url('assets/bg-guias.jpg') center/cover fixed}
+.bg-natureza{background:linear-gradient(rgba(11,7,20,.82),rgba(11,7,20,.94)),url('assets/bg-natureza.jpg') center/cover}
+.bg-meditacao{background:linear-gradient(rgba(11,7,20,.90),rgba(11,7,20,.96)),url('assets/bg-meditacao.jpg') center/cover fixed}
+.bg-final{background:linear-gradient(rgba(11,7,20,.78),rgba(11,7,20,.94)),url('assets/bg-buda.jpg') center/cover}
+@media(max-width:800px){.bg-lotus,.bg-guias,.bg-meditacao{background-attachment:scroll}}
+.popup{position:fixed;inset:0;background:rgba(5,2,12,.78);backdrop-filter:blur(6px);z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
+.popup.open{display:flex}.popup-box{max-width:520px;width:100%;text-align:center;background:linear-gradient(160deg,#2a1450,#120722);border:1px solid #d4af37;border-radius:26px;padding:42px 30px;box-shadow:0 40px 100px #000;position:relative;animation:pop .35s}@keyframes pop{from{transform:scale(.92);opacity:0}}
+.popup-x{position:absolute;top:12px;right:16px;background:none;border:0;color:#cfc4ea;font-size:28px;cursor:pointer}
+.video-wrap{position:relative;max-width:880px;margin:44px auto}
+.video-wrap .video{margin:0;max-width:none}
+.vclock{position:absolute;top:14px;right:14px;background:rgba(5,2,12,.82);border:1px solid rgba(212,175,55,.7);color:#f3d27a;font-weight:900;padding:8px 14px;border-radius:99px;font-size:15px;z-index:3;pointer-events:none;font-variant-numeric:tabular-nums}
+.vbar{height:8px;background:rgba(255,255,255,.15);border-radius:99px;margin:14px auto 6px;max-width:880px;overflow:hidden}
+.vbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#d4af37,#f3d27a);transition:width .4s}
+.btn.locked{opacity:.45;filter:grayscale(.6);pointer-events:none;cursor:not-allowed}
+.unlock-note{display:none;background:rgba(212,175,55,.14);border:1px solid #d4af37;color:#f3d27a;font-weight:800;border-radius:14px;padding:14px 18px;max-width:720px;margin:16px auto;animation:pop .4s}
+.unlock-note.show{display:block}
+.lock-msg{color:#cfc4ea;font-size:15px;margin-top:10px}
+.coupon{border:2px dashed #d4af37;border-radius:14px;padding:14px;font-size:26px;font-weight:950;letter-spacing:.08em;color:#f3d27a;margin:20px 0;cursor:pointer;background:rgba(212,175,55,.08)}
+
+.checklist{text-align:left;max-width:640px;margin:24px auto;font-size:18px}.checklist li{margin:10px 0;list-style:none}.checklist li:before{content:'✓ ';color:#f3d27a;font-weight:950}
+.seal{width:150px;height:150px;margin:10px auto;border:3px dashed #d4af37;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:950;color:#f3d27a;padding:18px;background:rgba(212,175,55,.1)}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}.step{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.11);border-radius:16px;padding:18px}.step b{color:#f3d27a;font-size:22px}
+
+.hero{background:linear-gradient(90deg,rgba(11,7,20,.96) 20%,rgba(11,7,20,.55) 60%,rgba(11,7,20,.25)),url('assets/portal.jpg') center/cover}</style></head><body>
+<header class=hero><div class=wrap><span class=badge>🌿 Aprofundamento · Ritual diário</span><h1>App Gahbriel Paes</h1>
+<p class=lead>Seu ritual diário no bolso: vela virtual, oração, búzios, tarô e gratidão. Um aprofundamento do programa Reprograme sua Vida em 21 Dias, com búzios, tarô, SOS por força e meditações.</p>
+<p><a class=btn href='https://pay.hotmart.com/W108931978A'>Quero garantir minha vaga</a></p>
+<div class=trust><span>✓ Ritual diário guiado</span><span>✓ Meditações com voz</span><span>✓ Planner e hábitos</span><span>✓ Garantia de 7 dias</span><span>✓ Pix, cartão ou boleto</span></div></div></header>
+<section class=bg-dor><div class='wrap reveal'><p class=eyebrow>Você se reconhece aqui?</p><h2>Não é falta de capacidade.<br>É falta de caminho.</h2>
+<p class=lead>Se esta área da vida anda travada, você não precisa de mais informação solta: precisa de prática guiada, um passo de cada vez, com verdade e sem promessa milagrosa.</p>
+<div class=grid><div class=card><h3>✓ É para você se…</h3><p>Você quer aprofundar ritual diário com prática diária simples e está disposto a praticar, não só assistir.</p></div>
+<div class=card><h3>✕ Não é para você se…</h3><p>Você procura milagre sem prática ou substituto de tratamento médico/psicológico ou de um zelador/casa espiritual.</p></div></div></div></section>
+<section class=bg-lotus><div class='wrap reveal'><p class=eyebrow>O que você recebe</p><h2>Entender com a mente.<br>Praticar com o coração.</h2>
+<div class=grid>
+<div class=card><img src='assets/portal.jpg' alt='App Gahbriel Paes'><h3>Ritual diário guiado</h3><p>4 módulos × 3 aulas dinâmicas, imagens em sincronia com a narração e legenda.</p></div>
+<div class=card><h3>🎧 Meditações com voz</h3><p>Práticas com sons binaurais e frequências, para ouvir onde estiver.</p></div>
+<div class=card><h3>📖 Textos de aprofundamento</h3><p>Conceito, passo a passo da prática, escrita e palavra de poder em cada aula.</p></div>
+<div class=card><h3>🎁 Planner e hábitos</h3><p>Caderno do curso, playlist de frequências e áudio SOS.</p></div>
+</div></div></section>
+<section class=bg-guias><div class='wrap reveal center'><img class=face src='assets/gahbriel-namaste.jpg' alt='Gahbriel Paes em namastê'>
+<p class=eyebrow>Quem te guia</p><h2>Gahbriel Paes</h2>
+<p class=lead style='margin:auto'>Yoga desde os 12 anos, professor de yoga e meditação desde 2016, 30 anos de busca pela expansão da consciência. Prática com verdade, sem promessa milagrosa.</p></div></section>
+<section id=oferta class=bg-natureza><div class='wrap reveal'><div class=offer><p class=eyebrow>App Gahbriel Paes</p><p class=price>R$ 19,90</p>
+<ul class=checklist><li>12 vídeos dinâmicos com legenda</li><li>Meditações com voz com frequências</li><li>12 textos de aprofundamento</li><li>Caderno, playlist e áudio SOS de bônus</li><li>Acesso imediato na área de membros da Hotmart</li></ul>
+<div class=seal>GARANTIA<br>7 DIAS<br>INCONDICIONAL</div>
+<p class=lead style='margin:auto'>Entre, assista, pratique. Se em 7 dias não fizer sentido, peça o reembolso pela Hotmart e devolvemos 100%, sem perguntas.</p>
+<p><a class=btn href='https://pay.hotmart.com/W108931978A'>Garantir meu acesso →</a></p>
+<p><small>Quem entra pelo programa de 21 dias encontra este curso em preço promocional somente no checkout. Comprando cursos juntos no checkout, o desconto é maior.</small></p></div></div></section>
+<section class=bg-meditacao><div class='wrap reveal'><p class=eyebrow>Perguntas frequentes</p><h2>Antes de decidir</h2>
+<details><summary>Preciso ter feito o programa de 21 dias?</summary><p>Não. Este curso funciona sozinho, e também aprofunda quem já fez o programa.</p></details>
+<details><summary>Preciso ter religião ou ser iniciado?</summary><p>Não. O conteúdo respeita todas as tradições e não exige iniciação.</p></details>
+<details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional pela Hotmart.</p></details>
+<details><summary>Como recebo o acesso?</summary><p>Imediatamente após o pagamento, na área de membros da Hotmart, no celular ou computador.</p></details>
+<p class=center><a class=btn href='https://pay.hotmart.com/W108931978A'>Começar agora →</a></p></div></section>
+<section class=bg-final><div class='wrap reveal center'><p class=eyebrow>Um passo de cada vez</p><h2>Seu caminho começa<br>com uma prática.</h2><p><a class=btn href='https://pay.hotmart.com/W108931978A'>Quero garantir minha vaga</a></p></div></section>
+<a class=wa href='https://wa.me/5531984850095'>💬 WhatsApp</a><div class=sticky><a class=btn href='https://pay.hotmart.com/W108931978A'>Quero garantir minha vaga</a></div>
+<footer>© 2026 Gahbriel Paes. Todos os direitos reservados. Proibida a cópia, reprodução ou distribuição sem autorização.<br>Sem promessa milagrosa: prática, presença e caminho.<br>Este conteúdo não substitui orientação médica, psicológica, jurídica ou de um zelador/casa espiritual.</footer>
+<script>const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')));document.querySelectorAll('.reveal').forEach(e=>io.observe(e))</script></body></html>

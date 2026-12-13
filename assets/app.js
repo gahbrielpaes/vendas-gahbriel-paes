@@ -1,0 +1,2 @@
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.play').forEach(b=>b.onclick=()=>{const v=document.createElement('video');v.src=b.dataset.src;v.controls=true;v.autoplay=true;v.playsInline=true;v.poster=b.dataset.poster;b.parentElement.replaceChildren(v);v.play().catch(()=>{})});
