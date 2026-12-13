@@ -74,7 +74,6 @@
 - Preços: soma de referência R$ 449,90 (R$ 97 + 9×R$ 37 + R$ 19,90); soma promocional R$ 327,90 (R$ 47 + 9×R$ 29 no checkout + R$ 19,90)
 - **Preço do combo: R$ 279** (≈15% sobre a soma promocional; economia de R$ 48,90)
 - ✅ Combo criado na Hotmart: Combo Completo Gahbriel Paes (ID 9249645, oferta pnxndsvf, R$ 279) — checkout https://pay.hotmart.com/H108947656X?checkoutMode=10 · divulgação https://go.hotmart.com/H108947656X?ap=5a86 · página https://gahbrielpaes.github.io/vendas-gahbriel-paes/combo.html (status na criação: cadastro em processo, aguardando liberação da Hotmart para o checkout abrir). Botões de combo.html e do índice já apontam para esse checkout.
-- Checkout provisório na página (transparente para o visitante): https://pay.hotmart.com/W108931978A?checkoutMode=10 (principal, aprofundados promocionais no checkout)
 - Link para o combo adicionado em index.html, app.html e nos 9 cursos/*.html
 
 ## Vídeos VSL por página (em produção em paralelo)
