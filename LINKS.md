@@ -66,3 +66,29 @@
 - https://linktr.ee/gabrielmp25
 
 © 2026 Gahbriel Paes. Todos os direitos reservados. Proibida a cópia, reprodução ou distribuição sem autorização.
+## Combo completo (NOVO — combo.html)
+- Página de vendas (nossa): combo.html — programa principal + 9 aprofundados + app, item a item
+- Preços: soma de referência R$ 449,90 (R$ 97 + 9×R$ 37 + R$ 19,90); soma promocional R$ 327,90 (R$ 47 + 9×R$ 29 no checkout + R$ 19,90)
+- **Preço proposto do combo: R$ 279** (≈15% sobre a soma promocional; economia de R$ 48,90)
+- ⚠️ PENDÊNCIA HOTMART: a oferta combo ainda NÃO existe na Hotmart — precisa ser criada/configurada (produto/oferta combo a R$ 279, ou cupom equivalente) pelo pai/browser. Não inventar link.
+- Checkout provisório na página (transparente para o visitante): https://pay.hotmart.com/W108931978A?checkoutMode=10 (principal, aprofundados promocionais no checkout)
+- Link para o combo adicionado em index.html, app.html e nos 9 cursos/*.html
+
+## Vídeos VSL por página (em produção em paralelo)
+- Principal: assets/vsl-web.mp4 + assets/vsl-poster.jpg (já no ar na página; vaga libera aos 50%)
+- App: assets/vsl-app.mp4 + assets/vsl-app-poster.jpg (player logo após o hero, relógio + barra de progresso)
+- Cursos (player logo após o hero, relógio + barra; preload=metadata, poster, controls):
+  - cursos/eu-sou-presenca.html → ../assets/vsl-eu-sou-presenca.mp4 (+ -poster.jpg)
+  - cursos/corpo-em-presenca.html → ../assets/vsl-corpo-em-presenca.mp4 (+ -poster.jpg)
+  - cursos/raizes-e-perdao.html → ../assets/vsl-raizes-e-perdao.mp4 (+ -poster.jpg)
+  - cursos/coracao-aberto.html → ../assets/vsl-coracao-aberto.mp4 (+ -poster.jpg)
+  - cursos/caminho-com-proposito.html → ../assets/vsl-caminho-com-proposito.mp4 (+ -poster.jpg)
+  - cursos/prosperidade-com-gratidao.html → ../assets/vsl-prosperidade-com-gratidao.mp4 (+ -poster.jpg)
+  - cursos/chama-interior.html → ../assets/vsl-chama-interior.mp4 (+ -poster.jpg)
+  - cursos/firmeza-e-axe.html → ../assets/vsl-firmeza-e-axe.mp4 (+ -poster.jpg)
+  - cursos/ativacao-dos-sete-raios.html → ../assets/vsl-ativacao-dos-sete-raios.mp4 (+ -poster.jpg)
+- Conferir presença dos 10 .mp4 + 10 posters em assets/ antes de gerar o zip/publicar.
+
+## Página principal — escassez honesta (2026-12-13)
+- Turma fundadora máx. 100 pessoas; R$ 47 é preço de lançamento e pode subir; "se esta página está disponível, ainda está rolando" (hero, oferta, fechamento e pop-up).
+- Pop-up de saída conferido/reforçado: 10% com BEMVINDO10 (R$ 47 → R$ 42,30), fecha no ×, clique fora ou Esc, 1× por sessão.
