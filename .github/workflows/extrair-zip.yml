@@ -1,0 +1,28 @@
+name: Extrair zip das paginas de vendas
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  extrair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extrair o zip preservando a estrutura
+        run: |
+          unzip -o vendas-gahbriel-paes.zip -d /tmp/extraido
+          SRC=/tmp/extraido
+          if [ ! -f "$SRC/index.html" ]; then
+            for d in "$SRC"/*/; do
+              if [ -f "${d}index.html" ]; then SRC="${d%/}"; break; fi
+            done
+          fi
+          cp -a "$SRC"/. .
+          rm -f vendas-gahbriel-paes.zip
+          ls -R | head -n 300
+      - name: Commit das paginas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publica paginas de vendas (index, app, cursos, assets)"
+          git push
