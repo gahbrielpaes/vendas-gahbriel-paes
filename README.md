@@ -32,3 +32,5 @@ Não publicar sem ele ver e aprovar.
 - Link elegante para combo.html em index.html, app.html e cursos/*.html.
 - Preços: principal R$ 47 (ref. R$ 97) · aprofundados R$ 37 avulso / R$ 29 no checkout do principal · app R$ 19,90 · combo proposto R$ 279.
 - Zip NÃO gerado nesta rodada (aguardar vídeos).
+
+<!-- republicacao 2026-12-13 -->
