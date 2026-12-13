@@ -18,6 +18,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Videos via CDN (artefato leve)
+        run: |
+          grep -R "vsl-" --include="*.html" --include="*.js" . || true
+          grep -rl "vsl-" --include="*.html" --include="*.js" . | xargs -r sed -i -E 's#(\.\./)?assets/(vsl-)#https://cdn.jsdelivr.net/gh/gahbrielpaes/vendas-gahbriel-paes@main/assets/\2#g'
+          grep -R "vsl-" --include="*.html" --include="*.js" . || true
+          rm -f assets/*.mp4
+          du -sh . assets
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
