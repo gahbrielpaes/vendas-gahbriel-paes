@@ -18,7 +18,6 @@ h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:22px 0}h2{font-size:cl
 details{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:18px 22px;margin:12px 0}summary{font-weight:800;cursor:pointer}
 .reveal{opacity:0;transform:translateY(28px);transition:.8s}.reveal.on{opacity:1;transform:none}
 .sticky{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;text-align:center}@media(min-width:800px){.sticky{display:none}}
-.wa{position:fixed;right:18px;bottom:86px;background:#25d366;color:#062b16;font-weight:900;padding:13px 18px;border-radius:99px;text-decoration:none;z-index:9}
 footer{padding:44px 0;color:#9b8fc0;text-align:center;font-size:14px}.center{text-align:center}
 .bg2{background:linear-gradient(rgba(11,7,20,.88),rgba(11,7,20,.94)),url('../assets/pratica-diaria.jpg') center/cover fixed}
 
@@ -56,6 +55,48 @@ footer{padding:44px 0;color:#9b8fc0;text-align:center;font-size:14px}.center{tex
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}table{width:100%;border-collapse:collapse;min-width:520px}th,td{padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.14);text-align:left}th{color:#f3d27a}td:last-child,th:last-child{text-align:right;white-space:nowrap}
 img{max-width:100%}
 @media(max-width:600px){section{padding:56px 0}.offer,.combo-banner{padding:28px 20px}.price{font-size:48px}.btn{padding:15px 22px;font-size:17px}}
+</style><style id=skills-motion>
+:root{--gold:#d4af37;--gold2:#f3d27a}
+#scrollProgress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#7c3aed,var(--gold2));z-index:100}
+.hero{overflow:hidden;isolation:isolate}
+.hero::before{content:'';position:absolute;inset:-6%;background:inherit;z-index:-2;animation:kenburns 24s ease-in-out infinite alternate}
+.hero::after{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 78% 22%,rgba(243,210,122,.22),transparent 34%),linear-gradient(180deg,transparent 65%,#0b0714)}
+@keyframes kenburns{from{transform:scale(1) translateX(0)}to{transform:scale(1.09) translateX(-1.5%)}}
+#particles{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.75}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{background:linear-gradient(100deg,#fff 20%,#f3d27a 48%,#fff 75%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
+@keyframes shine{to{background-position:220% center}}
+.badge{animation:floaty 4.5s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:'';position:absolute;top:0;bottom:0;width:45%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);transition:left .65s ease}
+.btn:hover::after,.btn:focus-visible::after{left:120%}
+.card,.step{will-change:transform}
+.reveal .card,.reveal .step{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.22,1,.36,1)}
+.reveal.on .card,.reveal.on .step{opacity:1;transform:none}
+.reveal.on .card:nth-child(2),.reveal.on .step:nth-child(2){transition-delay:.07s}
+.reveal.on .card:nth-child(3),.reveal.on .step:nth-child(3){transition-delay:.14s}
+.reveal.on .card:nth-child(4),.reveal.on .step:nth-child(4){transition-delay:.21s}
+.reveal.on .card:nth-child(5){transition-delay:.28s}.reveal.on .card:nth-child(6){transition-delay:.35s}
+.reveal.on .card:nth-child(7){transition-delay:.42s}.reveal.on .card:nth-child(8){transition-delay:.49s}
+.face{animation:floaty 6s ease-in-out infinite}
+.seal{animation:pulseSeal 3.2s ease-in-out infinite}
+@keyframes pulseSeal{0%,100%{box-shadow:0 0 0 0 rgba(212,175,55,.25)}50%{box-shadow:0 0 0 14px rgba(212,175,55,0)}}
+a:focus-visible,button:focus-visible,summary:focus-visible,video:focus-visible{outline:3px solid #f3d27a;outline-offset:4px}
+@media(max-width:800px){body{padding-bottom:86px}.hero{min-height:100svh;padding-top:76px}.sticky .btn{display:block}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal,.reveal .card,.reveal .step{opacity:1!important;transform:none!important}#particles{display:none}}
+
+::selection{background:#d4af37;color:#1d0b33}
+.card{transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .35s,box-shadow .35s}
+.card:hover{transform:translateY(-4px);border-color:rgba(212,175,55,.55);box-shadow:0 18px 44px rgba(0,0,0,.45),0 0 0 1px rgba(212,175,55,.15)}
+.card img{transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.card:hover img{transform:scale(1.04)}
+.btn{box-shadow:0 10px 30px rgba(212,175,55,.22);transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(212,175,55,.32)}
+.btn2{transition:transform .25s,border-color .25s,background .25s}
+.btn2:hover{transform:translateY(-2px)}
+details{transition:border-color .3s}details[open]{border-color:rgba(212,175,55,.5)}
+footer{border-top:1px solid rgba(212,175,55,.18)}
 </style></head><body>
 <header class=hero><div class=wrap><span class=badge>🌿 Aprofundamento · Família</span><h1>Raízes e Perdão</h1>
 <p class=lead>Ancestralidade, perdão e harmonia dentro de casa. Um aprofundamento do programa Reprograme sua Vida em 21 Dias, com Preto Velho e Kuan Yin.</p>
@@ -94,7 +135,7 @@ img{max-width:100%}
 <p class=center><a class=btn href='https://pay.hotmart.com/T108937931N'>Começar agora →</a></p></div></section>
 <section class=bg-final><div class='wrap reveal center'><p class=eyebrow>Um passo de cada vez</p><h2>Seu caminho começa<br>com uma prática.</h2><p><a class=btn href='https://pay.hotmart.com/T108937931N'>Quero garantir minha vaga</a></p></div></section>
 <div class=sticky><a class=btn href='https://pay.hotmart.com/T108937931N'>Quero garantir minha vaga</a></div>
-<footer>© 2026 Gahbriel Paes. Todos os direitos reservados. Proibida a cópia, reprodução ou distribuição sem autorização.<br>Sem promessa milagrosa: prática, presença e caminho.<br>Este conteúdo não substitui orientação médica, psicológica, jurídica ou de um zelador/casa espiritual.<br>Este produto é comercializado com apoio da Hotmart. A plataforma não faz controle editorial prévio dos produtos comercializados, nem avalia a tecnicidade e experiência daqueles que os produzem. A existência de um produto e sua aquisição, por meio da plataforma, não podem ser consideradas como garantia de qualidade de conteúdo e resultado, em qualquer hipótese.</footer>
+<footer>© 2026 Gahbriel Paes. Todos os direitos reservados. Proibida a cópia, reprodução ou distribuição sem autorização.<br>Sem promessa milagrosa: prática, presença e caminho.<br>Este conteúdo não substitui orientação médica, psicológica, jurídica ou de um zelador/casa espiritual.<br>Os cursos são vendidos pela Hotmart. Garantia incondicional de 7 dias, sem perguntas: reembolso solicitado pela plataforma Hotmart.</footer>
 <script>const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')));document.querySelectorAll('.reveal').forEach(e=>io.observe(e))</script>
 <script>
 (function(){var v=document.getElementById('vsl');if(!v)return;var clock=document.getElementById('vclock'),fill=document.getElementById('vfill'),status=document.getElementById('vstatus');
@@ -104,4 +145,19 @@ v.addEventListener('timeupdate',tick);v.addEventListener('loadedmetadata',tick);
 v.addEventListener('ended',function(){if(status)status.textContent='\u2713 V\u00EDdeo conclu\u00EDdo \u2014 garanta seu acesso abaixo.';if(fill)fill.style.width='100%'});
 tick();})();
 </script>
-</body></html>
+<div id=scrollProgress aria-hidden=true></div>
+<script>
+(function(){
+ var bar=document.getElementById('scrollProgress');
+ function prog(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max?h.scrollTop/max*100:0)+'%'}
+ addEventListener('scroll',prog,{passive:true});prog();
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ var hero=document.querySelector('.hero');if(!hero)return;
+ var c=document.createElement('canvas');c.id='particles';c.setAttribute('aria-hidden','true');hero.prepend(c);
+ var x=c.getContext('2d'),w,h,pts=[],raf;
+ function size(){w=c.width=hero.clientWidth;h=c.height=hero.clientHeight;pts=Array.from({length:Math.min(70,w/14)},function(){return{x:Math.random()*w,y:Math.random()*h,r:Math.random()*2.2+.6,s:Math.random()*.35+.12,o:Math.random()*.55+.2}})}
+ function draw(){x.clearRect(0,0,w,h);pts.forEach(function(p){p.y-=p.s;p.x+=Math.sin((p.y+p.r*20)/45)*.18;if(p.y<-4){p.y=h+4;p.x=Math.random()*w}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle='rgba(243,210,122,'+p.o+')';x.fill()});raf=requestAnimationFrame(draw)}
+ size();draw();addEventListener('resize',size);
+ document.addEventListener('visibilitychange',function(){if(document.hidden)cancelAnimationFrame(raf);else draw()});
+})();
+</script><script>(function(){var secs=document.querySelectorAll('section');secs.forEach(function(s){if(s.querySelector('.card')&&!s.classList.contains('reveal'))s.classList.add('reveal')});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll('.reveal:not(.on)').forEach(function(e){io.observe(e)})}else{document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('on')})}})();</script></body></html>
