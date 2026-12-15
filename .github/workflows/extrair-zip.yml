@@ -9,6 +9,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Baixar e extrair o zip preservando a estrutura
         run: |
+          for z in *.zip; do if [ -e "$z" ] && [ "$z" != "vendas-gahbriel-paes.zip" ]; then mv "$z" vendas-gahbriel-paes.zip; break; fi; done
           if [ ! -f vendas-gahbriel-paes.zip ]; then
             curl -L --fail -o vendas-gahbriel-paes.zip https://github.com/gahbrielpaes/vendas-gahbriel-paes/releases/latest/download/vendas-gahbriel-paes.zip
           fi
@@ -28,5 +29,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Atualiza paginas de vendas (videos e combo)" || echo "Sem alteracoes"
+          git commit -m "Atualiza paginas de vendas (skills motion)" || echo "Sem alteracoes"
           git push
