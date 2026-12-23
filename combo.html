@@ -1,175 +1,60 @@
-<!DOCTYPE html><html lang=pt-BR><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Combo Completo — Programa + 9 Aprofundamentos + App | Gahbriel Paes</title><meta name=description content='Tudo de uma vez: Reprograme sua Vida em 21 Dias, 9 cursos de aprofundamento e o App Reprograme sua Vida, com desconto de cerca de 15% sobre a soma promocional.'><style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0b0714;color:#f5f0ff;line-height:1.65}
-.wrap{max-width:1120px;margin:auto;padding:0 22px}section{padding:84px 0;position:relative}
-.hero{min-height:96vh;display:flex;align-items:center;background:linear-gradient(90deg,rgba(11,7,20,.96) 20%,rgba(11,7,20,.55) 60%,rgba(11,7,20,.25)),url('assets/portal.jpg') center/cover}
-.badge{display:inline-block;background:rgba(212,175,55,.16);border:1px solid #d4af37;color:#f3d27a;padding:7px 14px;border-radius:99px;font-size:14px;font-weight:700}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:22px 0}h2{font-size:clamp(30px,4vw,46px);line-height:1.15;margin:10px 0 22px}h3{margin:0 0 8px}
-.lead{font-size:clamp(18px,2.2vw,22px);color:#ddd3f5;max-width:720px}.eyebrow{color:#d4af37;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
-.btn{display:inline-block;background:linear-gradient(135deg,#d4af37,#f3d27a);color:#1a1205;font-weight:900;padding:17px 30px;border-radius:12px;text-decoration:none;font-size:18px;box-shadow:0 12px 34px rgba(212,175,55,.35);transition:.25s}.btn:hover{transform:translateY(-3px) scale(1.02)}
-.trust{display:flex;gap:16px;flex-wrap:wrap;color:#cfc4ea;margin-top:18px;font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.11);border-radius:20px;padding:26px;backdrop-filter:blur(8px);transition:.25s}.card:hover{transform:translateY(-5px);border-color:rgba(212,175,55,.6)}
-.card img{width:100%;height:210px;object-fit:cover;border-radius:14px;margin-bottom:16px}
-.face{width:150px;height:150px;object-fit:cover;border-radius:50%;border:4px solid #d4af37;box-shadow:0 18px 44px rgba(0,0,0,.5)}
-.video{max-width:880px;margin:44px auto;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55);border:1px solid rgba(212,175,55,.45)}
-.video video,.video img{width:100%;display:block}
-.price{font-size:64px;font-weight:950;color:#f3d27a}.old{text-decoration:line-through;color:#9b8fc0;font-size:24px}
-.offer{background:linear-gradient(160deg,rgba(88,28,135,.55),rgba(20,12,38,.9));border:1px solid rgba(212,175,55,.5);border-radius:26px;padding:42px;text-align:center}
-details{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:18px 22px;margin:12px 0}summary{font-weight:800;cursor:pointer}
-.reveal{opacity:0;transform:translateY(28px);transition:.8s}.reveal.on{opacity:1;transform:none}
-.sticky{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;text-align:center}@media(min-width:800px){.sticky{display:none}}
-footer{padding:44px 0;color:#9b8fc0;text-align:center;font-size:14px}.center{text-align:center}
-.bg2{background:linear-gradient(rgba(11,7,20,.88),rgba(11,7,20,.94)),url('assets/pratica-diaria.jpg') center/cover fixed}
-
-.bg-dor{background:linear-gradient(rgba(11,7,20,.90),rgba(11,7,20,.96)),url('assets/pessoa-estressada.jpg') center/cover}
-.bg-lotus{background:linear-gradient(rgba(11,7,20,.84),rgba(11,7,20,.94)),url('assets/bg-lotus.jpg') center/cover fixed}
-.bg-cadernos{background:linear-gradient(rgba(11,7,20,.88),rgba(11,7,20,.95)),url('assets/bg-cadernos.jpg') center/cover}
-.bg-guias{background:linear-gradient(rgba(11,7,20,.86),rgba(11,7,20,.95)),url('assets/bg-guias.jpg') center/cover fixed}
-.bg-natureza{background:linear-gradient(rgba(11,7,20,.82),rgba(11,7,20,.94)),url('assets/bg-natureza.jpg') center/cover}
-.bg-meditacao{background:linear-gradient(rgba(11,7,20,.90),rgba(11,7,20,.96)),url('assets/bg-meditacao.jpg') center/cover fixed}
-.bg-final{background:linear-gradient(rgba(11,7,20,.78),rgba(11,7,20,.94)),url('assets/bg-buda.jpg') center/cover}
-@media(max-width:800px){.bg-lotus,.bg-guias,.bg-meditacao{background-attachment:scroll}}
-.popup{position:fixed;inset:0;background:rgba(5,2,12,.78);backdrop-filter:blur(6px);z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
-.popup.open{display:flex}.popup-box{max-width:520px;width:100%;text-align:center;background:linear-gradient(160deg,#2a1450,#120722);border:1px solid #d4af37;border-radius:26px;padding:42px 30px;box-shadow:0 40px 100px #000;position:relative;animation:pop .35s}@keyframes pop{from{transform:scale(.92);opacity:0}}
-.popup-x{position:absolute;top:12px;right:16px;background:none;border:0;color:#cfc4ea;font-size:28px;cursor:pointer}
-.video-wrap{position:relative;max-width:880px;margin:44px auto}
-.video-wrap .video{margin:0;max-width:none}
-.vclock{position:absolute;top:14px;right:14px;background:rgba(5,2,12,.82);border:1px solid rgba(212,175,55,.7);color:#f3d27a;font-weight:900;padding:8px 14px;border-radius:99px;font-size:15px;z-index:3;pointer-events:none;font-variant-numeric:tabular-nums}
-.vbar{height:8px;background:rgba(255,255,255,.15);border-radius:99px;margin:14px auto 6px;max-width:880px;overflow:hidden}
-.vbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#d4af37,#f3d27a);transition:width .4s}
-.btn.locked{opacity:.45;filter:grayscale(.6);pointer-events:none;cursor:not-allowed}
-.unlock-note{display:none;background:rgba(212,175,55,.14);border:1px solid #d4af37;color:#f3d27a;font-weight:800;border-radius:14px;padding:14px 18px;max-width:720px;margin:16px auto;animation:pop .4s}
-.unlock-note.show{display:block}
-.lock-msg{color:#cfc4ea;font-size:15px;margin-top:10px}
-.coupon{border:2px dashed #d4af37;border-radius:14px;padding:14px;font-size:26px;font-weight:950;letter-spacing:.08em;color:#f3d27a;margin:20px 0;cursor:pointer;background:rgba(212,175,55,.08)}
-
-.checklist{text-align:left;max-width:640px;margin:24px auto;font-size:18px}.checklist li{margin:10px 0;list-style:none}.checklist li:before{content:'✓ ';color:#f3d27a;font-weight:950}
-.seal{width:150px;height:150px;margin:10px auto;border:3px dashed #d4af37;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:950;color:#f3d27a;padding:18px;background:rgba(212,175,55,.1)}
-.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}.step{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.11);border-radius:16px;padding:18px}.step b{color:#f3d27a;font-size:22px}
-
-.btn2{display:inline-block;border:1px solid #d4af37;color:#f3d27a;padding:14px 26px;border-radius:12px;text-decoration:none;font-weight:800;transition:.25s}.btn2:hover{background:rgba(212,175,55,.14);transform:translateY(-2px)}
-.honest-note{background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.65);border-radius:14px;padding:14px 18px;max-width:760px;color:#f5eeda}
-.combo-banner{background:linear-gradient(135deg,rgba(88,28,135,.65),rgba(20,12,38,.95));border:1px solid rgba(212,175,55,.6);border-radius:24px;padding:34px;text-align:center}
-.video-section{padding:64px 0 8px}
-.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}table{width:100%;border-collapse:collapse;min-width:520px}th,td{padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.14);text-align:left}th{color:#f3d27a}td:last-child,th:last-child{text-align:right;white-space:nowrap}
-img{max-width:100%}
-@media(max-width:600px){section{padding:56px 0}.offer,.combo-banner{padding:28px 20px}.price{font-size:48px}.btn{padding:15px 22px;font-size:17px}}
-</style><style id=skills-motion>
-:root{--gold:#d4af37;--gold2:#f3d27a}
-#scrollProgress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#7c3aed,var(--gold2));z-index:100}
-.hero{overflow:hidden;isolation:isolate}
-.hero::before{content:'';position:absolute;inset:-6%;background:inherit;z-index:-2;animation:kenburns 24s ease-in-out infinite alternate}
-.hero::after{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 78% 22%,rgba(243,210,122,.22),transparent 34%),linear-gradient(180deg,transparent 65%,#0b0714)}
-@keyframes kenburns{from{transform:scale(1) translateX(0)}to{transform:scale(1.09) translateX(-1.5%)}}
-#particles{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.75}
-.hero .wrap{position:relative;z-index:1}
-.hero h1{background:linear-gradient(100deg,#fff 20%,#f3d27a 48%,#fff 75%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
-@keyframes shine{to{background-position:220% center}}
-.badge{animation:floaty 4.5s ease-in-out infinite}
-@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-.btn{position:relative;overflow:hidden}
-.btn::after{content:'';position:absolute;top:0;bottom:0;width:45%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);transition:left .65s ease}
-.btn:hover::after,.btn:focus-visible::after{left:120%}
-.card,.step{will-change:transform}
-.reveal .card,.reveal .step{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.22,1,.36,1)}
-.reveal.on .card,.reveal.on .step{opacity:1;transform:none}
-.reveal.on .card:nth-child(2),.reveal.on .step:nth-child(2){transition-delay:.07s}
-.reveal.on .card:nth-child(3),.reveal.on .step:nth-child(3){transition-delay:.14s}
-.reveal.on .card:nth-child(4),.reveal.on .step:nth-child(4){transition-delay:.21s}
-.reveal.on .card:nth-child(5){transition-delay:.28s}.reveal.on .card:nth-child(6){transition-delay:.35s}
-.reveal.on .card:nth-child(7){transition-delay:.42s}.reveal.on .card:nth-child(8){transition-delay:.49s}
-.face{animation:floaty 6s ease-in-out infinite}
-.seal{animation:pulseSeal 3.2s ease-in-out infinite}
-@keyframes pulseSeal{0%,100%{box-shadow:0 0 0 0 rgba(212,175,55,.25)}50%{box-shadow:0 0 0 14px rgba(212,175,55,0)}}
-a:focus-visible,button:focus-visible,summary:focus-visible,video:focus-visible{outline:3px solid #f3d27a;outline-offset:4px}
-@media(max-width:800px){body{padding-bottom:86px}.hero{min-height:100svh;padding-top:76px}.sticky .btn{display:block}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal,.reveal .card,.reveal .step{opacity:1!important;transform:none!important}#particles{display:none}}
-
-::selection{background:#d4af37;color:#1d0b33}
-.card{transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .35s,box-shadow .35s}
-.card:hover{transform:translateY(-4px);border-color:rgba(212,175,55,.55);box-shadow:0 18px 44px rgba(0,0,0,.45),0 0 0 1px rgba(212,175,55,.15)}
-.card img{transition:transform .6s cubic-bezier(.22,1,.36,1)}
-.card:hover img{transform:scale(1.04)}
-.btn{box-shadow:0 10px 30px rgba(212,175,55,.22);transition:transform .25s,box-shadow .25s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(212,175,55,.32)}
-.btn2{transition:transform .25s,border-color .25s,background .25s}
-.btn2:hover{transform:translateY(-2px)}
-details{transition:border-color .3s}details[open]{border-color:rgba(212,175,55,.5)}
-footer{border-top:1px solid rgba(212,175,55,.18)}
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Combo Completo | Gahbriel Paes</title>
+<meta name="description" content="O caminho inteiro de uma vez: Reprograme sua Vida em 21 Dias, os 9 cursos de aprofundamento e o App Reprograme sua Vida — para você não precisar escolher por onde começar.">
+<style>:root{--ac:#f2d27c}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;background:#08160f;color:#f7ead0}
+.badge{background:#e9c46a;color:#231a05;font-family:Arial,sans-serif;font-size:13px;font-weight:800;text-align:center;padding:8px;letter-spacing:.08em}
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;overflow:hidden;padding:7vw 6vw}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 20s ease-in-out infinite alternate}
+@keyframes zoom{from{transform:scale(1.02)}to{transform:scale(1.16) translateX(-1.5%)}}
+@media(prefers-reduced-motion:reduce){.hero .bg{animation:none}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,20,12,.94) 28%,rgba(4,20,12,.55) 58%,rgba(4,20,12,.08))}
+.hero .in{position:relative;z-index:2;max-width:720px}
+.kicker{letter-spacing:.32em;color:var(--ac);font-family:Arial,sans-serif;font-size:13px;font-weight:700}
+h1{font-size:clamp(40px,6.4vw,84px);line-height:.98;margin:18px 0}h1 em{color:var(--ac);font-style:normal}
+.sub{font-size:clamp(18px,2.1vw,25px);line-height:1.55;max-width:620px}
+.cta{display:inline-block;margin-top:30px;background:linear-gradient(135deg,#b8860b,#f2d27c);color:#231a05;padding:18px 36px;border-radius:999px;font-family:Arial,sans-serif;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 12px 40px #000a}
+.cta:hover{filter:brightness(1.07)}
+.meta{margin-top:16px;font-family:Arial,sans-serif;font-size:14px;opacity:.92;line-height:1.6}
+section{padding:76px 6vw;max-width:1240px;margin:auto}
+h2{font-size:clamp(30px,4vw,52px);color:var(--ac);margin-bottom:14px;line-height:1.12}
+.lead{font-size:19px;line-height:1.6;max-width:760px;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:#10241a;border:1px solid #e9c46a44;border-radius:22px;padding:28px}
+.card h3{font-size:22px;margin-bottom:10px;color:#f2d27c}.card p{font-size:17px;line-height:1.55}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{width:100%;border-radius:26px;border:1px solid #e9c46a55}
+ul.check{list-style:none;font-size:18px;line-height:1.5}ul.check li{margin:14px 0;padding-left:34px;position:relative}
+ul.check li::before{content:"✓";position:absolute;left:0;color:var(--ac);font-weight:800}
+.offer{background:linear-gradient(160deg,#12291c,#0a1d13);border:1px solid #e9c46a66;border-radius:30px;padding:48px;text-align:center}
+.price{font-size:clamp(56px,8vw,92px);color:#f2d27c;line-height:1;margin:14px 0}
+.old{font-family:Arial,sans-serif;opacity:.85}
+.faq details{background:#10241a;border:1px solid #e9c46a33;border-radius:16px;padding:20px 24px;margin:14px 0}
+.faq summary{font-size:19px;cursor:pointer;color:#f2d27c}.faq p{margin-top:12px;font-size:17px;line-height:1.55}
+footer{padding:44px 6vw;font-family:Arial,sans-serif;font-size:13px;line-height:1.7;opacity:.82;border-top:1px solid #e9c46a33}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.thumbs a{color:#f7ead0;text-decoration:none;font-family:Arial,sans-serif;font-size:15px}
+.thumbs img{width:100%;height:190px;object-fit:cover;border-radius:18px;border:1px solid #e9c46a44;display:block;margin-bottom:8px}
+@media(max-width:760px){.split{grid-template-columns:1fr}.hero{min-height:86vh}.offer{padding:32px 22px}}
 </style></head><body>
-<header class=hero><div class=wrap><span class=badge>🌿 Combo completo · jornada inteira</span>
-<h1>Tudo de uma vez:<br>programa + 9 aprofundamentos + app</h1>
-<p class=lead>Para quem já sabe que quer o caminho inteiro: o programa <strong>Reprograme sua Vida em 21 Dias</strong>, os <strong>9 cursos de aprofundamento</strong> e o <strong>App Reprograme sua Vida</strong> — com desconto de cerca de <strong>15% sobre a soma dos preços promocionais</strong>, item a item, sem letra miúda.</p>
-<p><a class=btn href='https://pay.hotmart.com/H108947656X?checkoutMode=10'>Quero o combo completo →</a> <a class=btn2 href='#itens'>Ver o que está incluso</a></p>
-<p class=honest-note><strong>Transparência:</strong> o botão leva ao checkout do Combo Completo na Hotmart, com os 11 itens. Confira o total no checkout antes de pagar — garantia de 7 dias.</p>
-<div class=trust><span>✓ Pix, cartão ou boleto</span><span>✓ Garantia de 7 dias</span><span>✓ Acesso imediato</span><span>✓ Celular ou computador</span></div>
-</div></header>
-<section id=itens class=bg-lotus><div class='wrap reveal'><p class=eyebrow>O que está incluso</p><h2>11 itens, um só caminho</h2>
-<div class=grid>
-<div class=card><img src='assets/capa-do-programa.jpg' alt='Reprograme sua Vida em 21 Dias (programa principal)'><h3>Reprograme sua Vida em 21 Dias (programa principal)</h3><p>O caminho completo: 7 áreas da vida × 3 dias, 63 práticas guiadas (vídeo, áudio, prática e escrita), apostila e 8 bônus. É a base de tudo.</p><p><strong>R$ 47 lançamento (ref. R$ 97)</strong></p><p><a class=btn2 href='index.html'>Ver página →</a></p></div>
-<div class=card><img src='assets/curso-01-identidade.jpg' alt='Eu Sou Presença'><h3>Eu Sou Presença</h3><p>Identidade: quem você é por trás dos papéis que a vida te deu, com Oxalá, Exu e Ogum.</p><p><strong>R$ 37 avulso · R$ 29 no checkout</strong></p><p><a class=btn2 href='cursos/eu-sou-presenca.html'>Ver página →</a></p></div>
-<div class=card><img src='assets/curso-02-saude.jpg' alt='Corpo em Presença'><h3>Corpo em Presença</h3><p>Saúde: respiração, energia e descanso para voltar a habitar o próprio corpo, com Omolu, Preto Velho e Iemanjá.</p><p><strong>R$ 37 avulso · R$ 29 no checkout</strong></p><p><a class=btn2 href='cursos/corpo-em-presenca.html'>Ver página →</a></p></div>
-<div class=card><img src='assets/curso-03-familia.jpg' alt='Raízes e Perdão'><h3>Raízes e Perdão</h3><p>Família: ancestralidade, perdão e harmonia dentro de casa, com Preto Velho e Kuan Yin.</p><p><strong>R$ 37 avulso · R$ 29 no checkout</strong></p><p><a class=btn2 href='cursos/raizes-e-perdao.html'>Ver página →</a></p></div>
-<div class=card><img src='assets/curso-04-amor.jpg' alt='Coração Aberto'><h3>Coração Aberto</h3><p>Vida amorosa: amor-próprio primeiro, para amar sem se perder, com Oxum, Monja Coen e Iemanjá.</p><p><strong>R$ 37 avulso · R$ 29 no checkout</strong></p><p><a class=btn2 href='cursos/coracao-aberto.html'>Ver página →</a></p></div>
-<div class=card><img src='assets/curso-05-trabalho.jpg' alt='Caminho com Propósito'><h3>Caminho com Propósito</h3><p>Trabalho e propósito: foco, coragem e direção, com Ogum, São Jorge, Oxóssi e Krishna.</p><p><strong>R$ 37 avulso · R$ 29 no checkout</strong></p><p><a class=btn2 href='cursos/caminho-com-proposito.html'>Ver página →</a></p></div>
-<div class=card><img src='assets/curso-06-financas.jpg' alt='Prosperidade com Gratidão'><h3>Prosperidade com Gratidão</h3><p>Finanças: gratidão, organização e justiça na relação com o dinheiro, com Xangô e Oxalá.</p><p><strong>R$ 37 avulso · R$ 29 no checkout</strong></p><p><a class=btn2 href='cursos/prosperidade-com-gratidao.html'>Ver página →</a></p></div>
-<div class=card><img src='assets/curso-07-espiritualidade.jpg' alt='Chama Interior'><h3>Chama Interior</h3><p>Espiritualidade: mestres ascensos, decretos e conexão com o sagrado, com Saint Germain, São Miguel e Kuan Yin.</p><p><strong>R$ 37 avulso · R$ 29 no checkout</strong></p><p><a class=btn2 href='cursos/chama-interior.html'>Ver página →</a></p></div>
-<div class=card><img src='assets/curso-firmeza.jpg' alt='Firmeza e Axé'><h3>Firmeza e Axé</h3><p>Rituais simples e seguros para orixás e guias, com respeito, limites e verdade.</p><p><strong>R$ 37 avulso · R$ 29 no checkout</strong></p><p><a class=btn2 href='cursos/firmeza-e-axe.html'>Ver página →</a></p></div>
-<div class=card><img src='assets/curso-raios.jpg' alt='Ativação dos Sete Raios'><h3>Ativação dos Sete Raios</h3><p>Os sete raios e os mestres ascensos, tradição apresentada com honestidade, sem promessa milagrosa.</p><p><strong>R$ 37 avulso · R$ 29 no checkout</strong></p><p><a class=btn2 href='cursos/ativacao-dos-sete-raios.html'>Ver página →</a></p></div>
-<div class=card><img src='assets/portal.jpg' alt='App Reprograme sua Vida'><h3>App Reprograme sua Vida</h3><p>Seu ritual diário no bolso: vela virtual, oração, búzios, tarô, gratidão, meditações com voz, planner e hábitos.</p><p><strong>R$ 19,90</strong></p><p><a class=btn2 href='app.html'>Ver página →</a></p></div>
-</div></div></section>
-<section class=bg-cadernos><div class='wrap reveal'><p class=eyebrow>A conta, aberta</p><h2>Quanto custa separado, quanto custa no combo</h2>
-<div class=table-wrap><table>
-<tr><th>Item</th><th>Preço de referência / avulso</th><th>Preço promocional</th></tr>
-<tr><td>Programa principal (21 dias)</td><td>R$ 97,00</td><td>R$ 47,00 (lançamento)</td></tr>
-<tr><td>9 cursos de aprofundamento</td><td>9 × R$ 37,00 = R$ 333,00</td><td>9 × R$ 29,00 = R$ 261,00 (no checkout)</td></tr>
-<tr><td>App Reprograme sua Vida</td><td>R$ 19,90</td><td>R$ 19,90</td></tr>
-<tr><td><strong>Soma</strong></td><td><strong>R$ 449,90</strong></td><td><strong>R$ 327,90</strong></td></tr>
-<tr><td><strong>Combo completo</strong></td><td colspan=2><strong>R$ 279,00</strong> — cerca de 15% abaixo da soma promocional (economia de R$ 48,90) e R$ 170,90 abaixo da soma de referência</td></tr>
-</table></div>
-<p class=lead>O desconto do combo é calculado sobre os preços que você já pagaria comprando junto no checkout — não sobre preço inflado.</p>
-</div></section>
-<section class=bg-guias><div class='wrap reveal center'><img class=face src='assets/gahbriel-namaste.jpg' alt='Gahbriel Paes em namastê'>
-<p class=eyebrow>Quem te guia</p><h2>Gahbriel Paes</h2>
-<p class=lead style='margin:auto'>Yoga desde os 12 anos, professor de yoga e meditação desde 2016, 30 anos de busca pela expansão da consciência — Umbanda, budismo, Hare Krishna, Reiki, Cura Arcturiana, registros akáshicos e dois retiros Vipassana de 10 dias em silêncio. Prática com verdade, sem promessa milagrosa.</p></div></section>
-<section id=oferta class=bg-natureza><div class='wrap reveal'><div class=offer><p class=eyebrow>Combo completo</p>
-<p><span class=old>Soma promocional R$ 327,90</span></p><p class=price>R$ 279</p>
-<p class=lead style='margin:auto'>R$ 279 à vista, ou parcelado no cartão. Pix, cartão ou boleto pela Hotmart — confira o total no checkout antes de pagar.</p>
-<ul class=checklist>
-<li>Programa Reprograme sua Vida em 21 Dias completo, com apostila e 8 bônus</li>
-<li>9 cursos de aprofundamento (identidade, saúde, família, amor, propósito, prosperidade, espiritualidade, rituais e sete raios)</li>
-<li>App Reprograme sua Vida: ritual diário, meditações, planner e hábitos</li>
-<li>Acesso na área de membros da Hotmart, no celular ou computador</li>
-</ul>
-<div class=seal>GARANTIA<br>7 DIAS<br>INCONDICIONAL</div>
-<p class=lead style='margin:auto'>Entre, assista, pratique. Se em 7 dias não fizer sentido para você, peça o reembolso pela Hotmart e devolvemos 100% do investimento, sem perguntas.</p>
-<p><a class=btn href='https://pay.hotmart.com/H108947656X?checkoutMode=10'>Garantir o combo completo →</a></p>
-<p><small>Pix, cartão ou boleto pela Hotmart.</small></p>
-<p><a class=btn2 href='index.html'>← Voltar ao programa de 21 dias</a></p></div></div></section>
-<section class=bg-meditacao><div class='wrap reveal'><p class=eyebrow>Perguntas frequentes</p><h2>Antes de decidir</h2>
-<details><summary>O combo já está à venda por R$ 279?</summary><p>Sim. O botão leva ao checkout do Combo Completo na Hotmart, com os 11 itens. Confira sempre o total no checkout antes de pagar.</p></details>
-<details><summary>Preciso fazer tudo ao mesmo tempo?</summary><p>Não. Comece pelos 21 dias e aprofunde uma área por vez, no seu ritmo. O app acompanha o ritual diário.</p></details>
-<details><summary>Preciso ter religião ou ser iniciado?</summary><p>Não. O conteúdo respeita todas as tradições e não exige iniciação.</p></details>
-<details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional pela Hotmart.</p></details>
-<details><summary>Como recebo o acesso?</summary><p>Imediatamente após o pagamento, na área de membros da Hotmart, no celular ou computador.</p></details>
-<p class=center><a class=btn href='https://pay.hotmart.com/H108947656X?checkoutMode=10'>Começar agora →</a></p></div></section>
-<section class=bg-final><div class='wrap reveal center'><p class=eyebrow>Um dia de cada vez</p><h2>A jornada inteira,<br>sem comprar picado.</h2><p class=lead style='margin:auto'>Programa, aprofundamentos e app trabalhando juntos: consciência, reprogramação e ação.</p><p><a class=btn href='https://pay.hotmart.com/H108947656X?checkoutMode=10'>Quero o combo completo</a></p></div></section>
-
-<div class=sticky><a class=btn href='https://pay.hotmart.com/H108947656X?checkoutMode=10'>Quero o combo completo</a></div>
-<footer>© 2026 Gahbriel Paes. Todos os direitos reservados. Proibida a cópia, reprodução ou distribuição sem autorização.<br>Sem promessa milagrosa: prática, presença e caminho.<br>Este conteúdo não substitui orientação médica, psicológica, jurídica ou de um zelador/casa espiritual.<br>Os cursos são vendidos pela Hotmart. Garantia incondicional de 7 dias, sem perguntas: reembolso solicitado pela plataforma Hotmart.</footer>
-<script>const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')));document.querySelectorAll('.reveal').forEach(e=>io.observe(e))</script><div id=scrollProgress aria-hidden=true></div>
-<script>
-(function(){
- var bar=document.getElementById('scrollProgress');
- function prog(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max?h.scrollTop/max*100:0)+'%'}
- addEventListener('scroll',prog,{passive:true});prog();
- if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
- var hero=document.querySelector('.hero');if(!hero)return;
- var c=document.createElement('canvas');c.id='particles';c.setAttribute('aria-hidden','true');hero.prepend(c);
- var x=c.getContext('2d'),w,h,pts=[],raf;
- function size(){w=c.width=hero.clientWidth;h=c.height=hero.clientHeight;pts=Array.from({length:Math.min(70,w/14)},function(){return{x:Math.random()*w,y:Math.random()*h,r:Math.random()*2.2+.6,s:Math.random()*.35+.12,o:Math.random()*.55+.2}})}
- function draw(){x.clearRect(0,0,w,h);pts.forEach(function(p){p.y-=p.s;p.x+=Math.sin((p.y+p.r*20)/45)*.18;if(p.y<-4){p.y=h+4;p.x=Math.random()*w}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle='rgba(243,210,122,'+p.o+')';x.fill()});raf=requestAnimationFrame(draw)}
- size();draw();addEventListener('resize',size);
- document.addEventListener('visibilitychange',function(){if(document.hidden)cancelAnimationFrame(raf);else draw()});
-})();
-</script><script>(function(){var secs=document.querySelectorAll('section');secs.forEach(function(s){if(s.querySelector('.card')&&!s.classList.contains('reveal'))s.classList.add('reveal')});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll('.reveal:not(.on)').forEach(function(e){io.observe(e)})}else{document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('on')})}})();</script></body></html>
+<header class="hero"><img class="bg" src="assets/combo-hero.jpg" alt="Arte temática de Combo Completo">
+<div class="in"><div class="kicker">MATA • RIO • OURO — COMBO COMPLETO</div><h1>Cansado de começar e parar no <em>meio do caminho?</em></h1><p class="sub">O caminho inteiro de uma vez: Reprograme sua Vida em 21 Dias, os 9 cursos de aprofundamento e o App Reprograme sua Vida — para você não precisar escolher por onde começar.</p>
+<a class="cta" href="https://pay.hotmart.com/H108947656X?checkoutMode=10">QUERO O COMBO — R$ 279</a>
+<div class="meta">Programa + 9 aprofundamentos + app • 7 dias de garantia incondicional</div></div></header>
+<section><h2>Por que o combo existe</h2><p class="lead">Programa para reorganizar, aprofundamentos para ir fundo, app para manter a constância.</p><div class="grid"><div class="card"><h3>1.</h3><p>Um curso só não cobre as 7 áreas da vida</p></div><div class="card"><h3>2.</h3><p>Comprar avulso sai mais caro no total</p></div><div class="card"><h3>3.</h3><p>Sem prática diária, o aprendizado esfria</p></div></div></section>
+<section><div class="split"><div><h2>O que você recebe</h2><ul class="check"><li>Reprograme sua Vida em 21 Dias (R$ 47 avulso)</li><li>9 cursos de aprofundamento (R$ 37 cada avulso)</li><li>App Reprograme sua Vida (R$ 19,90 avulso)</li><li>Vídeos dinâmicos, áudios guiados e PDF por aula</li><li>Acesso imediato pelo celular ou computador</li></ul>
+<p class="lead" style="margin-top:24px">Sem promessa de milagre: prática guiada, passo a passo. O resultado depende da sua constância — e você tem 7 dias de garantia incondicional para decidir com calma.</p></div>
+<img src="assets/capa-ebook.jpg" alt="Arte de Combo Completo"></div></section>
+<section><h2>Tudo que entra no combo</h2>
+<p class="lead">Programa principal (R$ 47) + os 9 aprofundamentos abaixo (R$ 37 cada) + App Reprograme sua Vida (R$ 19,90).
+Somando avulso: <strong>R$ 399,90</strong>. No combo: <strong>R$ 279</strong> — economia de R$ 120,90.</p>
+<div class="thumbs"><a href="cursos/eu-sou-presenca.html"><img src="assets/eu-sou-presenca.jpg" alt="Eu Sou Presença">Eu Sou Presença — R$ 37</a><a href="cursos/corpo-em-presenca.html"><img src="assets/corpo-em-presenca.jpg" alt="Corpo em Presença">Corpo em Presença — R$ 37</a><a href="cursos/raizes-e-perdao.html"><img src="assets/raizes-e-perdao.jpg" alt="Raízes e Perdão">Raízes e Perdão — R$ 37</a><a href="cursos/coracao-aberto.html"><img src="assets/coracao-aberto.jpg" alt="Coração Aberto">Coração Aberto — R$ 37</a><a href="cursos/caminho-com-proposito.html"><img src="assets/caminho-com-proposito.jpg" alt="Caminho com Propósito">Caminho com Propósito — R$ 37</a><a href="cursos/prosperidade-com-gratidao.html"><img src="assets/prosperidade-com-gratidao.jpg" alt="Prosperidade com Gratidão">Prosperidade com Gratidão — R$ 37</a><a href="cursos/chama-interior.html"><img src="assets/chama-interior.jpg" alt="Chama Interior">Chama Interior — R$ 37</a><a href="cursos/firmeza-e-axe.html"><img src="assets/firmeza-e-axe.jpg" alt="Firmeza e Axé">Firmeza e Axé — R$ 37</a><a href="cursos/ativacao-dos-sete-raios.html"><img src="assets/ativacao-dos-sete-raios.jpg" alt="Ativação dos Sete Raios">Ativação dos Sete Raios — R$ 37</a></div></section>
+<section><div class="offer"><div class="kicker">INVESTIMENTO</div><p class="old">Avulso: <s>R$ 399,90</s> — economia de R$ 120,90</p><div class="price">R$ 279</div>
+<a class="cta" href="https://pay.hotmart.com/H108947656X?checkoutMode=10">QUERO O COMBO — R$ 279</a>
+<div class="meta">Pagamento pela Hotmart • Pix, cartão ou boleto • Acesso imediato após a confirmação<br>Garantia incondicional de 7 dias — reembolso pela Hotmart, sem perguntas</div></div></section>
+<section class="faq"><h2>Perguntas frequentes</h2><details><summary>Como recebo o acesso?</summary><p>Logo após a confirmação do pagamento, a Hotmart envia o acesso para o seu e-mail. Você assiste pelo celular ou computador, no seu ritmo.</p></details><details><summary>E se não for para mim?</summary><p>Você tem 7 dias de garantia incondicional: é só pedir o reembolso pela Hotmart, sem perguntas.</p></details><details><summary>Preciso de experiência anterior?</summary><p>Não. As práticas são guiadas passo a passo, pensadas para quem está começando ou retomando.</p></details><details><summary>Isso promete resultado garantido?</summary><p>Não — e desconfie de quem promete. Aqui você recebe prática, direção e constância guiada. O caminho é seu.</p></details></section>
+<footer>© 2026 Gahbriel Paes. Todos os direitos reservados. Conteúdo criado com auxílio de IA. Sem promoção paga.<br>
+Este conteúdo é de autoconhecimento e espiritualidade; não substitui acompanhamento médico, psicológico ou financeiro profissional.</footer>
+</body></html>
