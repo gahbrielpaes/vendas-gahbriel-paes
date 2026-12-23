@@ -22,6 +22,7 @@ jobs:
             done
           fi
           cp -a "$SRC"/. .
+          git checkout -- app-acesso.html
           rm -f vendas-gahbriel-paes.zip
           ls -R | head -n 300
       - name: Commit das paginas
